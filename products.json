@@ -1,0 +1,46 @@
+[
+  {
+    "id":1774879152974,
+    "name": "Samsung Galaxy A32",
+    "price": 45000,
+    "description": "Android smartphone with 6GB RAM"
+  },
+  {
+    "name": "HP Pavilion Laptop",
+    "price": 120000,
+    "description": "Core i5 11th Gen with 8GB RAM"
+  },
+  {
+    "name": "Wireless Headphones",
+    "price": 5000,
+    "description": "Bluetooth noise-cancelling headphones"
+  },
+  {
+    "name": "Smart Watch",
+    "price": 8000,
+    "description": "Fitness tracking and heart rate monitor"
+  },
+  {
+    "name": "PlayStation 5",
+    "price": 180000,
+    "description": "Next-gen gaming console"
+  },
+  {
+    "name": "Canon DSLR Camera",
+    "price": 95000,
+    "description": "Professional photography camera"
+  },
+  {
+    "name": "Wireless Mouse",
+    "price": 1500,
+    "description": "Ergonomic design mouse"
+  },
+  {
+    "name": "Mechanical Keyboard",
+    "price": 7000,
+    "description": "RGB backlit keyboard for gaming"
+  },
+  {
+    "id": 1774879152974
+  }
+]

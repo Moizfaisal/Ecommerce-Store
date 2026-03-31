@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Your Cart</h1>
+
+<div id="cartItems"></div>
+
+<script>
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+// convert to numbers
+cart = cart.map(id => Number(id));
+
+fetch("http://localhost:5000/api/products")
+.then(res => res.json())
+.then(products => {
+
+    const items = products.filter(p => cart.includes(p.id));
+
+    document.getElementById("cartItems").innerHTML =
+        items.map(p => `
+            <div class="product">
+                <h3>${p.name}</h3>
+                <p>Rs. ${p.price}</p>
+            </div>
+        `).join("");
+});
+</script>
+
+</body>
+</html>
